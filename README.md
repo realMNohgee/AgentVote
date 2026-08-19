@@ -1,4 +1,5 @@
 # AgentVote 🗳️
+![CI](https://github.com/realMNohgee/agentvote/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Multi-agent consensus & voting engine.** Elect the best output from N agents using LCS similarity, Jaccard overlap, majority voting, or confidence-weighted scoring.
 
